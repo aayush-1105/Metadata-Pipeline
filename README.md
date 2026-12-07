@@ -1,6 +1,11 @@
 # AI-Powered CI/CD Failure Predictor — Module I (Metadata Risk Gatekeeper)
 ## Pre-Build Commit Metadata Risk Gatekeeper
 
+> [!NOTE]
+> **Part of the Full Project:** This repository contains **Module I (Pre-Build Metadata Risk Gatekeeper)**, designed and built as part of the full **[AI-Powered CI/CD Pipeline Failure Predictor & RCA](https://github.com/Aditya-C-S/AI-Powered-CI-CD-Failure-Predictor-and-RCA)** system (integrated under `Metadata-Pipeline-main/`).
+>
+> This standalone repository preserves my full commit history, model training & calibration pipeline, and 38-feature extraction engine.
+
 > **A production-grade MLOps pipeline that predicts build failure risk from commit metadata before CI/CD execution begins.**
 > **Context for AI Agents**: This is the *pre-build* metadata risk predictor (Module I), decoupled from the mid-build log classifier (Module II). It runs calibrated LightGBM inference on 38 commit/PR features (git churn, CI history, social metrics, repo characteristics) in **< 3 ms** to gate risk decisions before any build runner is provisioned.
 
